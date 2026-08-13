@@ -1,34 +1,56 @@
-# Hi there, I'm Zhyrgalbek! 👋
+# Zhyrgalbek Kalykov
 
-## 🚀 AI/ML Engineer | Computer Science Student | AI Engineer
+AI and full-stack engineer. CS senior at North American University.
 
-Welcome to my GitHub! I'm passionate about building cool projects.
+I build products that ship: LLM applications, computer vision systems, and the backends behind them.
 
-### 🔥 What I'm Working On
-- 🤖 **Multi-Modal AI Voice Assistant** with speaker diarization and real-time processing
-- 🎧 **AI-Powered Podcast Analyzer** (Built at Meta's Llama 4 Hackathon)
-- 👁️ **Computer Vision Models** for human movement analysis
-- 🎓 **University AI Assistant** for student Q&A
+---
 
-### 💼 Experience
-- **Data Engineer Intern** @ AiKYNETIX (Improved model accuracy by 70%)
-- **Hackathon Participant** @ Meta & Cerebral Valley (Collaborated with Amazon & Microsoft engineers)
-- **Co-Founder** @ Kyrgyz Student Association
+## What I'm building
 
-### 🛠️ Tech Stack
+**[SpeedList AI](https://speedlist.ai)**: Production SaaS that automates e-commerce listings with multimodal LLMs. Schema-enforced outputs, retrieval grounding, real-time SSE streaming, Stripe billing. Saves customers 2,000+ hours/month.
+`Next.js` `React` `TypeScript` `FastAPI` `Gemini` `GCP`
+
+**[Vixa AI](https://vixa-alpha.vercel.app/)**: Real-time hazard detection for assistive navigation. Fuses YOLOv11 object detection, monocular depth, optical flow, and IoU tracking into per-object time-to-collision scoring with directional audio alerts.
+`Python` `PyTorch` `YOLOv11` `FastAPI` `WebSockets`
+
+**[Sonungo](https://sonungo.com)**: AI agent that autofills complex ATS job applications by semantically mapping DOM fields to parsed resume data. Cuts application time by 99%.
+`React` `TypeScript` `Manifest V3` `Gemini` `Gmail API`
+
+**[SuperPod](https://github.com/saptak/superpod)**: Semantic audio search for podcasts with embedding pipelines, topic clustering, and timestamp extraction. Built at Meta's Llama 4 Hackathon in Seattle.
+`FastAPI` `React` `ChromaDB` `PostgreSQL` `Llama 4` `FFmpeg`
+
+**[Pretalk](https://github.com/zkalykov/pretalk)**: Multimodal voice assistant with speaker diarization, VAD, and a RAG pipeline. Optimized GPU inference latency by 40 to 60ms.
+`Python` `Whisper` `pyannote.audio` `RAG`
+
+**[Canvas Reminder](https://canvas.sonungo.com)**: Containerized service syncing Canvas LMS deadlines to Telegram. Credentials secured with Cloud KMS envelope encryption. Zero missed deadlines across all users.
+`Python` `Docker` `Cloud Run` `Firestore` `Cloud KMS`
+
+---
+
+## Experience
+
+**Data Engineer Intern** @ [AiKYNETIX](https://aikynetix.com): Built a computer vision pipeline for movement detection (+70% model accuracy) and automated data workflows that cut manual processing by 90%.
+
+**Co-Founder** @ Kyrgyz Student Association: First Kyrgyz student organization at NAU.
+
+**Top 10 Finalist** @ NexHacks, Carnegie Mellon: Built Polywatcher, a real-time Polymarket data analyzer.
+
+---
+
+## Tech
+
 ```python
-languages = ["Python", "JavaScript", "TypeScript", "C++", "Java", "SQL"]
-ai_ml = ["PyTorch", "TensorFlow", "OpenCV", "scikit-learn", "OpenAI API"]
-web = ["React", "FastAPI", "Next.js", "PostgreSQL", "Tailwind CSS"]
-tools = ["Git", "Docker", "Google Colab", "ChromaDB", "FFmpeg"]
+languages = ["Python", "TypeScript", "JavaScript", "SQL", "C++", "Java"]
+ai_ml     = ["PyTorch", "TensorFlow", "OpenCV", "scikit-learn", "LangChain-style agents",
+             "LLM APIs (Claude, OpenAI, Gemini, Llama)", "RAG", "embeddings"]
+backend   = ["FastAPI", "Flask", "REST APIs", "WebSockets", "PostgreSQL", "Firestore", "ChromaDB"]
+frontend  = ["React", "Next.js", "Tailwind CSS", "Framer Motion"]
+infra     = ["Docker", "Kubernetes", "Terraform", "CI/CD", "GCP", "AWS", "Linux", "Git"]
 ```
 
+---
 
-### 📊 GitHub Stats
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=zkalykov&theme=dark&hide_border=true&border_radius=8)](https://git.io/streak-stats)
+## Contact
 
-
-### 📫 Let's Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/zhyrgalbekkalykov/)  
-- 🌐 [Portfolio](https://zkalykov.github.io/)  
-
+[Portfolio](https://kalykov.com) · [LinkedIn](https://www.linkedin.com/in/kalykov)
