@@ -1,5 +1,3 @@
-# Zhyrgalbek (ZK) Kalykov
-
 Hi, I'm ZK. I'm a CS senior at North American University in Houston, graduating in May 2027.
 
 I build full-stack and AI products that people actually use.
@@ -40,10 +38,10 @@ I build full-stack and AI products that people actually use.
 
 ## Tech
 
-**Languages:** Python, TypeScript, JavaScript, SQL, C++, Java
-**AI:** PyTorch, OpenCV, LLM APIs (OpenAI, Gemini, Claude), RAG, AI agents, computer vision
-**Backend:** FastAPI, Flask, Node.js, PostgreSQL, Firestore, REST APIs, WebSockets
-**Frontend:** React, Next.js, Tailwind CSS
+**Languages:** Python, TypeScript, JavaScript, SQL, C++, Java  
+**AI:** PyTorch, OpenCV, LLM APIs (OpenAI, Gemini, Claude), RAG, AI agents, computer vision  
+**Backend:** FastAPI, Flask, Node.js, PostgreSQL, Firestore, REST APIs, WebSockets  
+**Frontend:** React, Next.js, Tailwind CSS  
 **Cloud & tools:** Docker, Google Cloud, AWS, GitHub Actions, Linux, Git
 
 ---
