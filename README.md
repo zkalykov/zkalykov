@@ -2,7 +2,7 @@
 
 Hi, I'm ZK. I'm a CS senior at North American University in Houston, graduating in May 2027.
 
-I like building products people actually use, mostly full-stack apps and AI.
+I build full-stack and AI products that people actually use.
 
 ---
 
